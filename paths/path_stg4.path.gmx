@@ -1,0 +1,25 @@
+<path>
+  <kind>1</kind>
+  <closed>0</closed>
+  <precision>4</precision>
+  <backroom>8</backroom>
+  <hsnap>16</hsnap>
+  <vsnap>16</vsnap>
+  <points>
+    <point>-336,880,100</point>
+    <point>208,1216,100</point>
+    <point>352,1168,100</point>
+    <point>752,576,100</point>
+    <point>880,544,100</point>
+    <point>1024,576,100</point>
+    <point>1152,672,100</point>
+    <point>1200,752,100</point>
+    <point>1136,928,100</point>
+    <point>992,1072,100</point>
+    <point>864,1344,100</point>
+    <point>976,1488,100</point>
+    <point>1440,1648,100</point>
+    <point>1760,1600,100</point>
+    <point>2528,1216,100</point>
+  </points>
+</path>
